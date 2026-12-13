@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="transaction.css">
+</head>
+
+<body>
+    <header>
+        <div class="limit-offer">
+            <p>LIMITED OFFER: 30% OFF. Use RABBIT30 at Checkout. <span class="time">23 : 15 : 00</span> </p>
+        </div>
+        <div class="header">
+            <button class="menu-toggle"><img src="images/menu-toggle.png" alt=""></button>
+            <div class="logo-search-account">
+                <div class="logo-top-shelf">
+                    <img src="images/logo.png" alt="">
+                </div>
+                <div class="search">
+                    <input type="text" placeholder="Search">
+                    <div class="search-logo">
+                        <img src="images/search-normal.png" alt="">
+                    </div>
+                </div>
+
+                <div class="your-account-bag">
+                    <p>Your Account</p>
+                    <p> | </p>
+                    <div class="account-bag">
+                        <img src="images/bag-2.png" alt="">
+                        <div class="account">0</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-nav">
+                <ul>
+                    <li><a href="#">Shop All</a></li>
+                    <li><a href="#">Flower</a></li>
+                    <li><a href="#">Edibles</a></li>
+                    <li><a href="#">Concentrates</a></li>
+                    <li><a href="#">Mushrooms</a></li>
+                    <li><a href="#">Promotions/Bundles</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">Rewards</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="overlay hidden" id="cartOverlay"></div>
+
+        <div class="cart hidden">
+            <div class="no-product">
+                <div class="title">
+                    <h3>Your Cart</h3>
+                    <p>(<span class="amount">0</span>)</p>
+                </div>
+
+                <div class="frame">
+                    <div class="bag">
+                        <img src="images/bag-2 (1).png" alt="">
+                    </div>
+                    <button class="show-product">Show Product</button>
+                </div>
+            </div>
+
+            <div class="has-product">
+                <div class="title">
+                    <h3>Your Cart</h3>
+                    <p>(<span id="cart-count">1</span>)</p>
+                </div>
+
+                <div class="product-list" id="cart-groups">
+                    <div class="product-item">
+
+                        <div class="product-img-amount">
+
+
+                            <div class="product-img">
+                                <img src="images/prd2.png" alt="">
+                            </div>
+                            <div class="product-detail">
+                                <div class="item">
+                                    <div class="name-amount">
+                                        <h5>Mix And Match Shatter/Budder 28g (4 X 7G)</h5>
+                                        <div class="amount-money">
+                                            <div class="amount">2x</div>
+                                            <div class="money">$120.00</div>
+                                        </div>
+                                    </div>
+                                    <div class="dele-money">
+                                        <div class="dele-img">
+                                            <img src="images/close-circle.png" alt="">
+                                        </div>
+                                        <div class="money">$245.00</div>
+                                    </div>
+                                </div>
+
+                                <div class="item">
+                                    <div class="name-amount">
+                                        <h5>Add Integra Pack - 4g</h5>
+                                        <div class="amount-money">
+                                            <div class="amount">1x</div>
+                                            <div class="money">$2.00</div>
+                                        </div>
+                                    </div>
+                                    <div class="dele-money">
+                                        <div class="dele-img">
+                                            <img src="images/close-circle.png" alt="">
+                                        </div>
+                                        <div class="money">$2.00</div>
+                                    </div>
+                                </div>
+
+                                <div class="item">
+                                    <div class="name-amount">
+                                        <h5>Add Integra Pack - 8g</h5>
+                                        <div class="amount-money">
+                                            <div class="amount">1x</div>
+                                            <div class="money">$3.00</div>
+                                        </div>
+                                    </div>
+                                    <div class="dele-money">
+                                        <div class="dele-img">
+                                            <img src="images/close-circle.png" alt="">
+                                        </div>
+                                        <div class="money">$3.00</div>
+                                    </div>
+                                </div>
+
+                                <div class="subtotal">
+                                    <h6>Subtotal</h6>
+                                    <div class="money">$245.00</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="total">
+                            <h5>TOTAL</h5>
+                            <div class="money" id="cart-total">$305.00</div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <button class="checkout">Checkout</button>
+
+                <div class="payment">
+                    <h4>Secure payments provided by</h4>
+                    <div class="payments">
+                        <img src="images/mastercard.png" alt="">
+                        <img src="images/mastercard2.png" alt="">
+                        <img src="images/mastercard3.png" alt="">
+                        <img src="images/mastercard4.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="step-transaction">
+        <div class="step-frame">
+            <div class="step choosen" id="shopping-cart">
+                <div class="step-img">
+                    <img src="images/bag-2 (2).png" alt="">
+                </div>
+                <p>Shopping Cart</p>
+            </div>
+            <div class="space"></div>
+            <div class="step" id="checkout">
+                <div class="step-img">
+                    <img src="images/wallet.png" alt="">
+                </div>
+                <p>Checkout</p>
+            </div>
+            <div class="space"></div>
+            <div class="step" id="complete">
+                <div class="step-img">
+                    <img src="images/ticket-2.png" alt="">
+                </div>
+                <p>Order Complete</p>
+            </div>
+        </div>
+    </section>
+
+    <main class="step-content shopping-cart-step" id="shopping-cart-step">
+        <div class="your-cart">
+            <div class="cart-amount">
+                <h2>Your Cart</h2>
+                <p>(<span>3</span>)</p>
+            </div>
+            <div class="products">
+                <div class="item">
+                    <div class="item-img">
+                        <img src="images/prd2.png" alt="">
+                    </div>
+                    <div class="item-amount">
+                        <div class="group">
+                            <div class="name">
+                                <p>1x Khalifa Kush (AAAA)</p>
+                            </div>
+                            <div class="in-de">
+                                <div>-</div>
+                                <div>1</div>
+                                <div>+</div>
+                                <div class="money">#120.00</div>
+                            </div>
+                            <div class="money-item">$240.00</div>
+                        </div>
+
+                        <div class="group">
+                            <div class="name">
+                                <p>Add Integra Pack - 4g</p>
+                            </div>
+                            <div class="in-de">
+                                <div>-</div>
+                                <div>1</div>
+                                <div>+</div>
+                                <div class="money">$2.00</div>
+                            </div>
+                            <div class="money-item">$2.00</div>
+                        </div>
+
+                        <div class="subtotal-money">
+                            <p class="subtotal">Subtotal</p>
+                            <p>$245.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-img">
+                        <img src="images/prd3.png" alt="">
+                    </div>
+                    <div class="item-amount">
+                        <div class="group">
+                            <div class="name">
+                                <p>1x Jungle Diamond (AA+)</p>
+                            </div>
+                            <div class="in-de">
+                                <div>-</div>
+                                <div>1</div>
+                                <div>+</div>
+                                <div class="money">$200.00</div>
+                            </div>
+                            <div class="money-item">$240.00</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-img">
+                        <img src="images/prd3.png" alt="">
+                    </div>
+                    <div class="item-amount">
+                        <div class="group">
+                            <div class="name">
+                                <p>Shipwreck Edibles Gummy</p>
+                            </div>
+                            <div class="in-de">
+                                <div>-</div>
+                                <div>1</div>
+                                <div>+</div>
+                                <div class="money">$13.00</div>
+                            </div>
+                            <div class="money-item">$52.00</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="benefits">
+                <div class="item">
+                    <h4>Delivery</h4>
+                    <div class="content">
+                        <div class="img">
+                            <img src="images/transaction-minus.png" alt="">
+                        </div>
+                        <h5>Order by 10pm for free next day delivery on Orders overs $100</h5>
+                        <p>We deliver Monday to Saturday - excluding Holidays</p>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <h4></h4>
+                    <div class="content">
+                        <div class="img">
+                            <img src="images/box-time.png" alt="">
+                        </div>
+                        <h5>Free next day delivery to stores.</h5>
+                        <p>Home delivery is $4.99 for orders under $100 and is FREE for all orders over $100.</p>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <h4>Free Returns</h4>
+                    <div class="content">
+                        <div class="img">
+                            <img src="images/truck-time.png" alt="">
+                        </div>
+                        <p>30 days to return it to us for a refund. We have made returns SO EASY - you can now return
+                            your
+                            order to a store or send it with FedEx FOR FREE.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="export-checkout">
+            <div class="bill">
+                <div class="item">
+                    <p class="title">Subtotal</p>
+                    <p class="money">$497.00</p>
+                </div>
+                <div class="item">
+                    <p class="title">Discount</p>
+                    <p class="money">$0.0</p>
+                </div>
+                <div class="item">
+                    <p class="title">Shipping Costs</p>
+                    <p class="money">$50.00</p>
+                </div>
+            </div>
+
+            <div class="coupon">
+                <input type="text" name="coupon" id="" placeholder="Coupon code">
+                <button class="coupon-btn">Apply Coupon</button>
+            </div>
+
+            <div class="free-ship">
+                <div class="slide">
+                    <div class="blue"></div>
+                    <div class="not-blue"></div>
+                </div>
+                <p>Get Free <span class="shipping">Shipping</span> for orders over <span class="money">$100.00</span>
+                </p>
+                <a href="#">Continue Shopping</a>
+            </div>
+
+            <div class="checkout">
+                <div class="name">Checkout</div>
+                <div>|</div>
+                <div class="money">$547.00</div>
+            </div>
+
+            <div class="payment">
+                <h4>Secure payments provided by</h4>
+                <div class="payments">
+                    <img src="images/mastercard.png" alt="">
+                    <img src="images/mastercard2.png" alt="">
+                    <img src="images/mastercard3.png" alt="">
+                    <img src="images/mastercard4.png" alt="">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <main class="step-content checkout-step not-step-now" id="checkout-step">
+        <div class="shipping-info">
+            <form action="" class="checkout-form">
+                <section class="shipping-section">
+                    <div class="section-header">
+                        <h3>Shipping</h3>
+                        <span>(3)</span>
+                    </div>
+
+                    <div class="form-grid">
+
+                        <div class="form-name">
+
+
+                            <div class="form-group">
+                                <label for="first-name">FIRST NAME *</label>
+                                <input type="text" id="first-name" name="firstName" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="last-name">LAST NAME *</label>
+                                <input type="text" id="last-name" name="lastName" requried>
+                            </div>
+                        </div>
+
+                        <!-- Country -->
+                        <div class="form-group full-width">
+                            <label for="country">COUNTRY / REGION *</label>
+                            <select name="country" id="country" required>
+                                <option value="Singapore">Singapore</option>
+                                <option value="Vietname">Vietname</option>
+                                <option value="USA">United States</option>
+                            </select>
+                        </div>
+
+                        <!-- Address -->
+                        <div class="form-group full-width">
+                            <label for="address">STRESS ADDRESS</label>
+                            <input type="text" id="address" name="address" placeholder="House number and street name"
+                                required>
+                            <input type="text" name="appartment" placeholder="Apartment, suite, unit, etc. (optional)">
+                        </div>
+
+                        <!-- City, Province, Postcode -->
+                        <div class="city-province-postcode">
+                            <div class="form-group">
+                                <label for="city">TOWN / CITY *</label>
+                                <input type="text" id="city" name="city" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="province">PROVINCE *</label>
+                                <select name="province" id="province" required>
+                                    <option value="">Select province</option>
+                                    <option value="Hanoi">Hanoi</option>
+                                    <option value="HCMC">Ho Chi Minh City</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="postcode">POSTCODE / ZIP *</label>
+                                <input type="text" id="postcode" name="postcode" required>
+                            </div>
+
+                        </div>
+
+                        <div class="phone-email">
+                            <div class="form-group">
+                                <label for="phone">PHONE (OPTIONAL)</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">EMAIL ADDRESS *</label>
+                                <input type="email" id="email" name="email" placeholder="phanhnd@gmail.com" required>
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+
+                <section class="form-section">
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="different-address">
+                        <label for="different-address">
+                            Ship to a different Address?
+                        </label>
+                    </div>
+
+                    <div class="different-address-form is-hidden" id="different-address-form">
+                        <h4>Shipping Address</h4>
+
+                        
+                    </div>
+
+                    <div class="form-group">
+                        <label for="order-notes">ORDER NOTES (OPTIONAL)</label>
+                        <textarea name="orderNotes" id="order-notes"
+                            placeholder="Notes about your order, e.g. special notes for delivery."></textarea>
+                    </div>
+                </section>
+
+                <!-- 3. OUT OF STOCK -->
+                <section class="form-section">
+                    <div class="form-group">
+                        <label for="stock-option">
+                            What would you like us to do if an item is out of Stock?
+                        </label>
+
+                        <select name="stockOption" id="stock-option">
+                            <option value="contact">Contact me (With delay)</option>
+                            <option value="refund">Refund me</option>
+                            <option value="replace">Replace with another item</option>
+                        </select>
+                    </div>
+                </section>
+
+                <!-- 4. WHERE DID YOU HEAR ABOUT US -->
+                <section class="form-section">
+                    <div class="form-group">
+                        <label for="source">Where did you hear About Us</label>
+
+                        <textarea name="source" id="source"
+                            placeholder="Tell us how you found our website..."></textarea>
+                    </div>
+                </section>
+            </form>
+        </div>
+
+        <div class="checkout-bill">
+            <div class="list-money">
+                <div class="item">
+                    <p class="title">Subtotal</p>
+                    <p class="content">$497.00</p>
+                </div>
+                <div class="item">
+                    <p class="title">Shipping</p>
+                    <p class="content">New York, US</p>
+                </div>
+                <div class="item">
+                    <p class="title">Discount</p>
+                    <p class="content">$0.0</p>
+                </div>
+                <div class="item">
+                    <p class="title">Shipping Costs</p>
+                    <p class="content">$50.00</p>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="email-money">
+                <p>Email Money Transfer</p>
+                <img src="images/Clip path group.png" alt="">
+            </div>
+
+            <div class="coupon">
+                <input type="text" id="coupon-code" placeholder="Coupon code">
+                <button>Apply Coupon</button>
+            </div>
+
+            <hr>
+
+            <form action="" class="policies">
+                <div class="form-group">
+                    <input type="checkbox" id="confirm" required>
+                    <label for="confirm">
+                        I confirm that my address is 100% correct and WILL NOT hold Top Shelf BC liable if this shipment
+                        is sent to an incorrect address. *
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <input type="checkbox" id="signme">
+                    <label for="signme">
+                        Sign me up to receive email updates and news (optional)
+                    </label>
+                </div>
+            </form>
+
+            <hr>
+
+            <div class="your-point">
+                <div class="point">
+                    <img src="images/Icon (1).png" alt="">
+                    <p>Your point</p>
+                    <span>10.850</span>
+                </div>
+                <div class="tick">
+
+                </div>
+            </div>
+
+            <div class="place-order-btn">
+                <div>Place Order</div>
+                <div>|</div>
+                <div>$547.00</div>
+            </div>
+
+            <div class="payment">
+                <h4>SECURE PAYMENTS PROVIDED BY</h4>
+                <div class="payments">
+                    <img src="images/mastercard.png" alt="">
+                    <img src="images/mastercard2.png" alt="">
+                    <img src="images/mastercard3.png" alt="">
+                    <img src="images/mastercard4.png" alt="">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <main class="step-content order-complete-step not-step-now" id="complete-step">
+        <div class="header">
+            <h3>Your Order</h3>
+            <div class="paid">
+                <img src="images/tick-circle (1).png" alt="">
+                <p>Paid</p>
+            </div>
+        </div>
+
+        <div class="products">
+            <div class="group">
+                <div class="product-img">
+                    <img src="images/prd2.png" alt="">
+                </div>
+
+                <div class="product-list">
+                    <div class="item">
+                        <div class="name">1x Khalifa Kush (AAAA)</div>
+                        <div class="slg-money">
+                            <p class="slg">2x</p>
+                            <p class="price">$120.00</p>
+                        </div>
+                        <div class="money">$240.00</div>
+                    </div>
+
+                    <div class="item">
+                        <div class="name">Add Integra Pack - 4g</div>
+                        <div class="slg-money">
+                            <p class="slg">1x</p>
+                            <p class="price">$2.00</p>
+                        </div>
+                        <div class="money">$2.00</div>
+                    </div>
+
+                    <div class="item">
+                        <div class="name">Add Integra Pack - 8g</div>
+                        <div class="slg-money">
+                            <p class="slg">1x</p>
+                            <p class="price">$3.00</p>
+                        </div>
+                        <div class="money">$3.00</div>
+                    </div>
+
+                    <div class="subtotal">
+                        <p class="title">Subtotal</p>
+                        <p class="money">$245.00</p>
+                    </div>
+                </div>
+            </div>
+
+
+             <div class="group">
+                <div class="product-img">
+                    <img src="images/prd3.png" alt="">
+                </div>
+
+                <div class="product-list">
+                    <div class="item">
+                        <div class="name">1x Jungle Diamond (AA+)</div>
+                        <div class="slg-money">
+                            <p class="slg">1x</p>
+                            <p class="price">$200.00</p>
+                        </div>
+                        <div class="money">$200.00</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group">
+                <div class="product-img">
+                    <img src="images/prd2.png" alt="">
+                </div>
+
+                <div class="product-list">
+                    <div class="item">
+                        <div class="name">Shipwreck Edibles Gummy</div>
+                        <div class="slg-money">
+                            <p class="slg">4x</p>
+                            <p class="price">$13.00</p>
+                        </div>
+                        <div class="money">$52.00</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="total">
+                <div class="title">TOTAL</div>
+                <div class="money-total">$497.00</div>
+            </div>
+        </div>
+
+        <div class="summary-bill">
+            <div class="shipping">
+                <div class="item">
+                    <div class="title">Shipping</div>
+                    <div class="content">New York, US</div>
+                </div>
+
+                <div class="item">
+                    <div class="title">Shipping Options</div>
+                    <div class="content">Same-Day Dispatching</div>
+                </div>
+
+                <div class="item">
+                    <div class="title">Email Money Transfer</div>
+                    <div class="content">Interac</div>
+                </div>
+            </div>
+            <div class="price-bill">
+                <div class="item">
+                    <div class="title">Subtotal</div>
+                    <div class="content">$497.00</div>
+                </div>
+
+                <div class="item">
+                    <div class="title">Discount</div>
+                    <div class="content">$0.0</div>
+                </div>
+
+                <div class="item">
+                    <div class="title">Shipping Costs</div>
+                    <div class="content">$90.00</div>
+                </div>
+
+                <div class="item">
+                    <div class="title">Point</div>
+                    <div class="content">-$250</div>
+                </div>
+
+                <div class="total-item">
+                    <div class="title">TOTAL</div>
+                    <div class="content">$297.00</div>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="shop-now">
+            <p>New Order, Click button below</p>
+            <button>Shop Now</button>
+        </div>
+    </main>
+
+    <script src="transaction.js"></script>
+</body>
+
+</html>

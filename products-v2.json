@@ -1,0 +1,207 @@
+{
+  "categories": [
+    {
+      "id": "flowers",
+      "label": "Flowers"
+    },
+    {
+      "id": "mushrooms",
+      "label": "Mushrooms"
+    },
+    {
+      "id": "concentrate",
+      "label": "Concentrate"
+    },
+    {
+      "id": "edibles",
+      "label": "Edibles"
+    },
+    {
+      "id": "all",
+      "label": "Shop All Weeb"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "category": "flowers",
+      "badge": "FLOWER",
+      "title": "2 Oz Deal Watermelon Zkittles + Purple Gushers",
+      "rating": 4.6,
+      "reviews": 135,
+      "strain": "Sativa 100%",
+      "price": 80.0,
+      "currency": "$",
+      "unit": "/ gram",
+      "image": "https://via.placeholder.com/160x160?text=Watermelon+Zkittles",
+      "variants": [
+        "28g",
+        "1/2lb",
+        "1/4lb"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "flowers",
+      "badge": "FLOWER",
+      "title": "Mix and Match Shatter/Budder 28g (4 X 7G)",
+      "rating": 4.8,
+      "reviews": 214,
+      "strain": "Indica 80%",
+      "price": 102.0,
+      "currency": "$",
+      "unit": "/ pack",
+      "image": "https://via.placeholder.com/160x160?text=Mix+Match+Flower",
+      "variants": [
+        "28g",
+        "1/2lb",
+        "1/4lb"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "flowers",
+      "badge": "FLOWER",
+      "title": "2 Oz Deal Ahi Tuna + Master Tuna",
+      "rating": 4.9,
+      "reviews": 98,
+      "strain": "Hybrid 50/50",
+      "price": 120.0,
+      "currency": "$",
+      "unit": "/ oz",
+      "image": "https://via.placeholder.com/160x160?text=Ahi+Tuna",
+      "variants": [
+        "14g",
+        "28g",
+        "1/2lb"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "mushrooms",
+      "badge": "MUSHROOMS",
+      "title": "Golden Teacher Dried Magic Mushrooms",
+      "rating": 4.7,
+      "reviews": 182,
+      "strain": "Psilocybe Cubensis",
+      "price": 45.0,
+      "currency": "$",
+      "unit": "/ 7g",
+      "image": "https://via.placeholder.com/160x160?text=Golden+Teacher",
+      "variants": [
+        "3.5g",
+        "7g",
+        "14g",
+        "28g"
+      ]
+    },
+    {
+      "id": 5,
+      "category": "mushrooms",
+      "badge": "MUSHROOMS",
+      "title": "Blue Meanies Premium Craft Caps",
+      "rating": 4.5,
+      "reviews": 64,
+      "strain": "High Potency",
+      "price": 55.0,
+      "currency": "$",
+      "unit": "/ 7g",
+      "image": "https://via.placeholder.com/160x160?text=Blue+Meanies",
+      "variants": [
+        "3.5g",
+        "7g",
+        "14g"
+      ]
+    },
+    {
+      "id": 6,
+      "category": "concentrate",
+      "badge": "CONCENTRATE",
+      "title": "Live Resin Diamonds - Pink Kush",
+      "rating": 4.9,
+      "reviews": 149,
+      "strain": "Indica 90%",
+      "price": 35.0,
+      "currency": "$",
+      "unit": "/ gram",
+      "image": "https://via.placeholder.com/160x160?text=Live+Resin",
+      "variants": [
+        "1g",
+        "3.5g",
+        "7g"
+      ]
+    },
+    {
+      "id": 7,
+      "category": "concentrate",
+      "badge": "CONCENTRATE",
+      "title": "Afghan Black Hash Reserve",
+      "rating": 4.4,
+      "reviews": 77,
+      "strain": "Indica 100%",
+      "price": 25.0,
+      "currency": "$",
+      "unit": "/ gram",
+      "image": "https://via.placeholder.com/160x160?text=Afghan+Hash",
+      "variants": [
+        "2g",
+        "7g",
+        "14g"
+      ]
+    },
+    {
+      "id": 8,
+      "category": "edibles",
+      "badge": "EDIBLES",
+      "title": "Sour Watermelon THC Gummies (500mg)",
+      "rating": 4.8,
+      "reviews": 310,
+      "strain": "Sativa Dominant",
+      "price": 22.0,
+      "currency": "$",
+      "unit": "/ pack",
+      "image": "https://via.placeholder.com/160x160?text=THC+Gummies",
+      "variants": [
+        "1 Pack",
+        "3 Packs",
+        "5 Packs"
+      ]
+    },
+    {
+      "id": 9,
+      "category": "edibles",
+      "badge": "EDIBLES",
+      "title": "Belgian Dark Chocolate Infused Bar",
+      "rating": 4.7,
+      "reviews": 118,
+      "strain": "Hybrid 50/50",
+      "price": 28.0,
+      "currency": "$",
+      "unit": "/ bar",
+      "image": "https://via.placeholder.com/160x160?text=Infused+Chocolate",
+      "variants": [
+        "300mg",
+        "600mg",
+        "1000mg"
+      ]
+    },
+    {
+      "id": 10,
+      "category": "flowers",
+      "badge": "FLOWER",
+      "title": "Gas Mask Craft AAAA+ Smalls",
+      "rating": 4.9,
+      "reviews": 205,
+      "strain": "Indica 85%",
+      "price": 95.0,
+      "currency": "$",
+      "unit": "/ oz",
+      "image": "https://via.placeholder.com/160x160?text=Gas+Mask",
+      "variants": [
+        "14g",
+        "28g",
+        "1/4lb"
+      ]
+    }
+  ]
+}

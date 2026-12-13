@@ -1,0 +1,116 @@
+{
+  "categories": [
+    {
+      "id": "flowers",
+      "label": "Flowers"
+    },
+    {
+      "id": "mushrooms",
+      "label": "Mushrooms"
+    },
+    {
+      "id": "concentrate",
+      "label": "Concentrate"
+    },
+    {
+      "id": "edibles",
+      "label": "Edibles"
+    },
+    {
+      "id": "all",
+      "label": "Shop All Weeb"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "category": "flowers",
+      "badge": "FLOWER",
+      "title": "2 Oz Deal Watermelon Zkittles + Purple Gushers",
+      "rating": "4.6/5",
+      "reviews": 135,
+      "strain": "Sativa 100%",
+      "price": 80,
+      "currency": "$",
+      "unit": "/ gram",
+      "image": "https://via.placeholder.com/160x160?text=Flower",
+      "variants": [
+        "28g",
+        "1/2lb",
+        "1/4lb"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "flowers",
+      "badge": "FLOWER",
+      "title": "2 Oz Deal Watermelon Zkittles + Purple Gushers",
+      "rating": "4.6/5",
+      "reviews": 135,
+      "strain": "Sativa 100%",
+      "price": 80,
+      "currency": "$",
+      "unit": "/ gram",
+      "image": "https://via.placeholder.com/160x160?text=Flower",
+      "variants": [
+        "28g",
+        "1/2lb",
+        "1/4lb"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "flowers",
+      "badge": "FLOWER",
+      "title": "2 Oz Deal Watermelon Zkittles + Purple Gushers",
+      "rating": "4.6/5",
+      "reviews": 135,
+      "strain": "Sativa 100%",
+      "price": 80,
+      "currency": "$",
+      "unit": "/ gram",
+      "image": "https://via.placeholder.com/160x160?text=Flower",
+      "variants": [
+        "28g",
+        "1/2lb",
+        "1/4lb"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "flowers",
+      "badge": "FLOWER",
+      "title": "2 Oz Deal Watermelon Zkittles + Purple Gushers",
+      "rating": "4.6/5",
+      "reviews": 135,
+      "strain": "Sativa 100%",
+      "price": 80,
+      "currency": "$",
+      "unit": "/ gram",
+      "image": "https://via.placeholder.com/160x160?text=Flower",
+      "variants": [
+        "28g",
+        "1/2lb",
+        "1/4lb"
+      ]
+    },
+    {
+      "id": 5,
+      "category": "flowers",
+      "badge": "FLOWER",
+      "title": "2 Oz Deal Watermelon Zkittles + Purple Gushers",
+      "rating": "4.6/5",
+      "reviews": 135,
+      "strain": "Sativa 100%",
+      "price": 80,
+      "currency": "$",
+      "unit": "/ gram",
+      "image": "https://via.placeholder.com/160x160?text=Flower",
+      "variants": [
+        "28g",
+        "1/2lb",
+        "1/4lb"
+      ]
+    }
+  ]
+}
