@@ -1,4 +1,4 @@
-const products = [
+/* const products = [
     {
         id: 1,
         name: "2 Oz Deal Watermelon Zkittles + Purple Gushers",
@@ -91,4 +91,4 @@ function renderProducts(products) {
     }).join("");
 }
 
-renderProducts(products)
+renderProducts(products) */

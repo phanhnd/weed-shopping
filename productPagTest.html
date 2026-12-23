@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="productPage.css">
+
+</head>
+
+<body data-page="product">
+    <header>
+        <div class="limit-offer">
+            <p>LIMITED OFFER: 30% OFF. Use RABBIT30 at Checkout. <span class="time">23 : 15 : 00</span> </p>
+        </div>
+        <div class="header">
+            <button class="menu-toggle"><img src="images/menu-toggle.png" alt=""></button>
+            <div class="logo-search-account">
+                <div class="logo-top-shelf">
+                    <img src="images/logo.png" alt="">
+                </div>
+                <div class="search">
+                    <input type="text" placeholder="Search">
+                    <div class="search-logo">
+                        <img src="images/search-normal.png" alt="">
+                    </div>
+                </div>
+
+                <div class="your-account-bag">
+                    <p>Your Account</p>
+                    <p> | </p>
+                    <div class="account-bag">
+                        <img src="images/bag-2.png" alt="">
+                        <div class="account">0</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-nav">
+                <ul>
+                    <li><a href="#">Shop All</a></li>
+                    <li><a href="#">Flower</a></li>
+                    <li><a href="#">Edibles</a></li>
+                    <li><a href="#">Concentrates</a></li>
+                    <li><a href="#">Mushrooms</a></li>
+                    <li><a href="#">Promotions/Bundles</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">Rewards</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="overlay hidden" id="cartOverlay"></div>
+
+        <div class="cart hidden">
+            <div class="no-product">
+                <div class="title">
+                    <h3>Your Cart</h3>
+                    <p>(<span class="amount">0</span>)</p>
+                </div>
+
+                <div class="frame">
+                    <div class="bag">
+                        <img src="images/bag-2 (1).png" alt="">
+                    </div>
+                    <button class="show-product">Show Product</button>
+                </div>
+            </div>
+
+            <div class="has-product">
+                <div class="title">
+                    <h3>Your Cart</h3>
+                    <p>(<span id="cart-count">1</span>)</p>
+                </div>
+
+                <div class="product-list" id="cart-groups">
+                    <div class="product-item">
+
+                        <div class="product-img-amount">
+
+
+                            <div class="product-img">
+                                <img src="images/prd2.png" alt="">
+                            </div>
+                            <div class="product-detail">
+                                <div class="item">
+                                    <div class="name-amount">
+                                        <h5>Mix And Match Shatter/Budder 28g (4 X 7G)</h5>
+                                        <div class="amount-money">
+                                            <div class="amount">2x</div>
+                                            <div class="money">$120.00</div>
+                                        </div>
+                                    </div>
+                                    <div class="dele-money">
+                                        <div class="dele-img">
+                                            <img src="images/close-circle.png" alt="">
+                                        </div>
+                                        <div class="money">$245.00</div>
+                                    </div>
+                                </div>
+
+                                <div class="item">
+                                    <div class="name-amount">
+                                        <h5>Add Integra Pack - 4g</h5>
+                                        <div class="amount-money">
+                                            <div class="amount">1x</div>
+                                            <div class="money">$2.00</div>
+                                        </div>
+                                    </div>
+                                    <div class="dele-money">
+                                        <div class="dele-img">
+                                            <img src="images/close-circle.png" alt="">
+                                        </div>
+                                        <div class="money">$2.00</div>
+                                    </div>
+                                </div>
+
+                                <div class="item">
+                                    <div class="name-amount">
+                                        <h5>Add Integra Pack - 8g</h5>
+                                        <div class="amount-money">
+                                            <div class="amount">1x</div>
+                                            <div class="money">$3.00</div>
+                                        </div>
+                                    </div>
+                                    <div class="dele-money">
+                                        <div class="dele-img">
+                                            <img src="images/close-circle.png" alt="">
+                                        </div>
+                                        <div class="money">$3.00</div>
+                                    </div>
+                                </div>
+
+                                <div class="subtotal">
+                                    <h6>Subtotal</h6>
+                                    <div class="money">$245.00</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="total">
+                            <h5>TOTAL</h5>
+                            <div class="money" id="cart-total">$305.00</div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <button class="checkout">Checkout</button>
+
+                <div class="payment">
+                    <h4>Secure payments provided by</h4>
+                    <div class="payments">
+                        <img src="images/mastercard.png" alt="">
+                        <img src="images/mastercard2.png" alt="">
+                        <img src="images/mastercard3.png" alt="">
+                        <img src="images/mastercard4.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="display-product">
+            <div class="imgs">
+                <div class="large-img">
+                    <img src="images/spiderman0.png" alt="">
+                </div>
+
+                <div class="small-imgs">
+                    <div class="small-item choosen">
+                        <img src="images/spiderman0.png" alt="">
+                    </div>
+
+                    <div class="small-item">
+                        <img src="images/spiderman1.png" alt="">
+                    </div>
+
+                    <div class="small-item">
+                        <img src="images/spiderman2.png" alt="">
+                    </div>
+
+                    <div class="small-item">
+                        <img src="images/spiderman3.png" alt="">
+                    </div>
+                </div>
+            </div>
+
+            <div class="information">
+                <div class="in-content">
+                    <p class="title">Concentrates</p>
+                    <h1>Mix And Match Shatter/Budder 28g (4 X 7G)</h1>
+                    <div class="country">
+                        <div class="item">Indica</div>
+                        <div class="item">Sativa 100%</div>
+                    </div>
+
+                    <div class="price-review">
+                        <div class="prices">
+                            <p class="delete">$200.00</p>
+                            <p>$120.00</p>
+                        </div>
+
+                        <div class="star-reviews">
+                            <div class="star">
+                                <img src="images/star.png" alt="">
+                                <p>4.6/5</p>
+                            </div>
+                            <div>|</div>
+                            <div class="review">
+                                <p><span>135</span> Reviews</p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="affect">
+                        <div class="item">
+                            <div class="img">
+                                <img src="images/colorfilter.png" alt="">
+                            </div>
+                            <div class="content">
+                                <p class="title">EFFECT</p>
+                                <p>Calming, Creative, Happy, Relaxing, Uplifting</p>
+                            </div>
+                        </div>
+
+                        <div class="item">
+                            <div class="img">
+                                <img src="images/mdi_brain-freeze-outline.png" alt="">
+                            </div>
+                            <div class="content">
+                                <p class="title">MAY RELIEVE</p>
+                                <p>Anxiety, Arthritis, Chronic Pain, Depression, Fatigue, Inflammation, Insomnia,
+                                    Irregular Bowel Movements, Migraines, Mood Swings</p>
+                            </div>
+                        </div>
+
+                        <div class="item">
+                            <div class="img">
+                                <img src="images/carbon_smoke.png" alt="">
+                            </div>
+                            <div class="content">
+                                <p class="title">AROMAS</p>
+                                <p>Chemical, Citrus, Earthy, Pungent, Sour</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="description">
+                        <h3>Description</h3>
+                        <p>Jungle Diamonds is a slightly indica dominant hybrid strain (60% indica/40% sativa)
+                            created through crossing the infamous Slurricane X Gorilla Glue #4 strains.</p>
+                    </div>
+
+                    <div class="weight-integra">
+                        <div class="weight">
+                            <h3>Weight</h3>
+                            <div class="gram">
+                                <div class="item choosen">28g</div>
+                                <div class="item">1/2lb</div>
+                                <div class="item">1/4lb</div>
+                            </div>
+                        </div>
+
+                        <div class="integra">
+                            <h3>Add Integra Pack</h3>
+                            <div class="gram-dola">
+                                <div class="item">
+                                    <div class="tick">
+                                        <img src="images/Tick.png" alt="">
+                                    </div>
+
+                                    <p>4g (+$2.00)</p>
+                                </div>
+
+                                <div class="item">
+                                    <div class="tick">
+                                        <img src="images/Tick.png" alt="">
+                                    </div>
+
+                                    <p>8g (+$3.00)</p>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+
+                    <div class="note-purchase">
+                        <p>Purchase this product now and earn <span>80</span> Points!</p>
+                    </div>
+
+                    <div class="bill">
+                        <div class="product-price">
+                            <div class="item">
+                                <div class="name">Khalifa Kush (AAAA) 2x</div>
+                                <div class="money">$120.00</div>
+                            </div>
+
+                            <div class="item">
+                                <div class="name">Add Integra Pack - 4g</div>
+                                <div class="money">$2.00</div>
+                            </div>
+
+                            <div class="item">
+                                <div class="name">Add Integra Pack - 8g</div>
+                                <div class="money">$3.00</div>
+                            </div>
+                        </div>
+
+                        <div class="amount-add">
+                            <div class="amount">
+                                <div class="increase-decrease">
+                                    <div class="decrease">-</div>
+                                    <div class="number">2</div>
+                                    <div class="increase">+</div>
+                                </div>
+                                <div class="space"></div>
+                                <div class="note">In Stock</div>
+                            </div>
+
+                            <div class="add-to-cart">
+                                <div class="add">Add To Cart</div>
+                                <div>|</div>
+                                <div class="money">$245.00</div>
+                            </div>
+                        </div>
+
+                        <div class="list-tick">
+                            <div class="item">
+                                <div class="img-tick">
+                                    <img src="images/tick-circle.png" alt="">
+                                </div>
+                                <p>Free Xpress Shipping on orders over <span>$149</span></p>
+                            </div>
+
+                            <div class="item">
+                                <div class="img-tick">
+                                    <img src="images/tick-circle.png" alt="">
+                                </div>
+                                <p>Order before 12:00pm for sameday dispatch</p>
+                            </div>
+
+                            <div class="item">
+                                <div class="img-tick">
+                                    <img src="images/tick-circle.png" alt="">
+                                </div>
+                                <p>Support & ordering open 7 day a week</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sku-categories">
+                        <div class="sku">
+                            <div>sku</div>
+                            <div>:</div>
+                            <div>N/A</div>
+                        </div>
+                        <div class="categories">
+                            <div>Categories</div>
+                            <div>:</div>
+                            <div>AAAA Weed, Indica</div>
+                        </div>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="comment">
+                    <div class="titles">
+                        <div class="item" id="description">
+                            <div>Description</div>
+                        </div>
+                        <div class="item choosen" id="comment">
+                            <div>Reviews <span>(350)</span></div>
+                        </div>
+                        <div class="item" id="refer">
+                            <div>Refer a Friend</div>
+                        </div>
+                    </div>
+
+                    <div class="content description-frame off">
+                        <p>Jungle Diamonds is a slightly indica dominant hybrid strain (60% indica/40% sativa) created
+                            through crossing the infamous Slurricane X Gorilla Glue #4 strains. Named for its gorgeous
+                            appearance and breeder, Jungle Diamonds is a favorite of indica and hybrid lovers alike
+                            thanks to its delicious taste and tingly, arousing high. Jungle Diamonds buds have sparkling
+                            oversized spade-shaped olive green nugs with vivid amber hairs and a thick frosty blanket of
+                            glittering tiny blue-tinted white crystal trichomes. As you pull apart each sticky little
+                            nugget, aromas of spicy mocha coffee and fruity herbs are released. </p>
+
+                        <p>The flavor is of sweet chocolate with hints of fresh ripe berries to it, too. The Jungle
+                            Diamonds high is just as delicious, with happy effects that will boost the spirits and kick
+                            negative thoughts and moods to the curb. You’ll feel a tingly sense in your body from start
+                            to finish that serves to remove any aches or pains while leaving you pretty aroused at
+                            times. This is accompanied by a blissfully unfocused heady lift that leaves your head in the
+                            clouds without causing sedation. With these effects and its pretty high 17-24% THC level,
+                            Jungle Diamonds is ideal for experienced patients with chronic pain, cramps or muscle spasms
+                            and appetite loss or nausea.</p>
+                    </div>
+
+                    <div class="content comment-frame">
+                        <div class="comment-list" id="comment-list">
+                            <div class="cmt-item">
+                                <div class="name-date">
+                                    <div class="user">
+                                        <div class="ava">
+                                            <img src="images/ava.png" alt="">
+                                        </div>
+                                        <p class="name">Vikki Starr</p>
+                                    </div>
+
+                                    <div class="space">|</div>
+
+                                    <div class="date">January 15, 2023</div>
+                                </div>
+
+                                <hr>
+
+                                <div class="review-star">
+                                    <img src="images/Star3.png" alt="">
+                                </div>
+
+                                <div class="review-text">
+                                    <p>Absolutely love TopShelfBC; affordable on any budget and such fast delivery,
+                                        straight to my door! I recommend them to all my friends and family for their 420
+                                        needs.</p>
+                                </div>
+                            </div>
+
+                            <div class="cmt-item">
+                                <div class="name-date">
+                                    <div class="user">
+                                        <div class="ava">
+                                            <img src="images/ava.png" alt="">
+                                        </div>
+                                        <p class="name">Vikki Starr</p>
+                                    </div>
+
+                                    <div class="space">|</div>
+
+                                    <div class="date">January 15, 2023</div>
+                                </div>
+
+                                <hr>
+
+                                <div class="review-star">
+                                    <img src="images/Star3.png" alt="">
+                                </div>
+
+                                <div class="review-text">
+                                    <p>Absolutely love TopShelfBC; affordable on any budget and such fast delivery,
+                                        straight to my door! I recommend them to all my friends and family for their 420
+                                        needs.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="show-more">Show more</div>
+
+
+                        <hr class="space">
+
+                        <div class="review">
+                            <h3>Add A Review</h3>
+                            <div class="your-rating">
+                                <p>Your rating</p>
+                                <p>:</p>
+                                <div class="star">
+                                    <div class="item-star">
+                                        <img src="images/Vector.png" alt="" class="one-star">
+                                    </div>
+                                    <img src="images/star (2).png" alt="" class="one-star">
+                                    <img src="images/star-empty.png" alt="">
+                                    <img src="images/star-empty.png" alt="">
+                                    <img src="images/star-empty.png" alt="">
+                                    <img src="images/star-empty.png" alt="">
+                                </div>
+                            </div>
+
+                            <div class="your-review">
+                                <p>Your Review <span>*</span></p>
+                                <textarea name="your-review" id="" placeholder="Enter your review"></textarea>
+                            </div>
+
+                            <button>Submit</button>
+                        </div>
+
+                    </div>
+
+                    <div class="content refer-frame off">
+                        <div class="referral-program">
+                            <h4>Referral Program</h4>
+
+                            <p>Absolutely love TopShelfBC; affordable on any budget and such fast delivery, straight to
+                                my door! I recommend them to all my friends and family for their 420 needs.</p>
+                        </div>
+
+                        <hr>
+
+                        <div class="copied">
+                            <div class="item">
+                                <div class="red-space"></div>
+                                <div class="content">
+                                    <h5>Your Referral URL</h5>
+                                    <p>Refferal code is available onyly to users with at least one order.</p>
+                                </div>
+                                <div class="copy-img">
+                                    <img src="images/copiedBtn.png" alt="">
+                                </div>
+                            </div>
+
+                            <div class="item">
+                                <div class="red-space"></div>
+                                <div class="content">
+                                    <h5>Your Coupon Code to share</h5>
+                                    <p>Referral code is available only to users with at least one order.</p>
+                                </div>
+                                <div class="copy-img">
+                                    <img src="images/copiedBtn.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="share-social">
+                            <div class="item">
+                                <div class="img">
+                                    <img src="images/Facebook.png" alt="">
+                                </div>
+                                <p>Share via Facebook</p>
+                            </div>
+
+                            <div class="item">
+                                <div class="img">
+                                    <img src="images/Twitter.png" alt="">
+                                </div>
+                                <p>Share via Twitter</p>
+                            </div>
+
+                            <div class="item">
+                                <div class="img">
+                                    <img src="images/Whatsapp.png" alt="">
+                                </div>
+                                <p>Share via Whatsapp</p>
+                            </div>
+                        </div>
+
+                        <div class="share-email">
+                            <h4>Or share via email</h4>
+                            <div class="email-form">
+                                <div class="title">
+                                    <p>Email</p>
+                                    <p>Name</p>
+                                </div>
+                                <div class="email-item">
+                                    <div class="input">
+                                        <input type="email" placeholder="Enter your email">
+                                        <input type="text" placeholder="Enter your name">
+                                    </div>
+                                    <div class="add">
+                                        <img src="images/Button (1).png" alt="">
+                                    </div>
+                                </div>
+                                <div class="email-item">
+                                    <div class="input">
+                                        <input type="email" placeholder="Enter your email">
+                                        <input type="text" placeholder="Enter your name">
+                                    </div>
+                                    <div class="add">
+                                        <img src="images/Button (1).png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="send-emails">Send Emails</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <hr class="hr-featured">
+
+        <section class="featured-product">
+            <div class="title">
+                <h2>Featured Product</h2>
+                <p class="show-all" id="featured-product-show-all">Show All</p>
+            </div>
+
+            <div class="product-list" id="featured-product-list">
+                <!-- <div class="item-detail">
+                    <div class="item-img">
+                        <img src="images/sample-item.png" alt="">
+                    </div>
+                    <div class="item-info">
+                        <p class="flower">FLOWER</p>
+                        <p class="name">2 Oz Deal Watermelon Zkittles + Purple Gushers</p>
+                        <div class="review">
+                            <div class="review-star">
+                                <div><img src="images/star.png" alt=""></div>
+                                <p><span>4.6</span>/5</p>
+                            </div>
+                            <div>|</div>
+                            <div>
+                                <span>135</span> Reviews
+                            </div>
+                        </div>
+                        <div class="material">
+                            <p>Sativa 100%</p>
+                        </div>
+                    </div>
+                    <div class="info-buy">
+                        <div class="gram">
+                            <span class="dollar">$80.00</span> / gram
+                        </div>
+                        <div class="gram-details">
+                            <div class="gram-detail-item">28g</div>
+                            <div class="gram-detail-item">1/2lb</div>
+                            <div class="gram-detail-item">1/4lb</div>
+                        </div>
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="item-detail">
+                    <div class="item-img">
+                        <img src="images/sample-item.png" alt="">
+                    </div>
+                    <div class="item-info">
+                        <p class="flower">FLOWER</p>
+                        <p class="name">2 Oz Deal Watermelon Zkittles + Purple Gushers</p>
+                        <div class="review">
+                            <div class="review-star">
+                                <div><img src="images/star.png" alt=""></div>
+                                <p><span>4.6</span>/5</p>
+                            </div>
+                            <div>|</div>
+                            <div>
+                                <span>135</span> Reviews
+                            </div>
+                        </div>
+                        <div class="material">
+                            <p>Sativa 100%</p>
+                        </div>
+                    </div>
+                    <div class="info-buy">
+                        <div class="gram">
+                            <span class="dollar">$80.00</span> / gram
+                        </div>
+                        <div class="gram-details">
+                            <div class="gram-detail-item">28g</div>
+                            <div class="gram-detail-item">1/2lb</div>
+                            <div class="gram-detail-item">1/4lb</div>
+                        </div>
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+
+
+                <div class="item-detail">
+                    <div class="item-img">
+                        <img src="images/sample-item.png" alt="">
+                    </div>
+                    <div class="item-info">
+                        <p class="flower">FLOWER</p>
+                        <p class="name">2 Oz Deal Watermelon Zkittles + Purple Gushers</p>
+                        <div class="review">
+                            <div class="review-star">
+                                <div><img src="images/star.png" alt=""></div>
+                                <p><span>4.6</span>/5</p>
+                            </div>
+                            <div>|</div>
+                            <div>
+                                <span>135</span> Reviews
+                            </div>
+                        </div>
+                        <div class="material">
+                            <p>Sativa 100%</p>
+                        </div>
+                    </div>
+                    <div class="info-buy">
+                        <div class="gram">
+                            <span class="dollar">$80.00</span> / gram
+                        </div>
+                        <div class="gram-details">
+                            <div class="gram-detail-item">28g</div>
+                            <div class="gram-detail-item">1/2lb</div>
+                            <div class="gram-detail-item">1/4lb</div>
+                        </div>
+                        <button>Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="item-detail">
+                    <div class="item-img">
+                        <img src="images/sample-item.png" alt="">
+                    </div>
+                    <div class="item-info">
+                        <p class="flower">FLOWER</p>
+                        <p class="name">2 Oz Deal Watermelon Zkittles + Purple Gushers</p>
+                        <div class="review">
+                            <div class="review-star">
+                                <div><img src="images/star.png" alt=""></div>
+                                <p><span>4.6</span>/5</p>
+                            </div>
+                            <div>|</div>
+                            <div>
+                                <span>135</span> Reviews
+                            </div>
+                        </div>
+                        <div class="material">
+                            <p>Sativa 100%</p>
+                        </div>
+                    </div>
+                    <div class="info-buy">
+                        <div class="gram">
+                            <span class="dollar">$80.00</span> / gram
+                        </div>
+                        <div class="gram-details">
+                            <div class="gram-detail-item">28g</div>
+                            <div class="gram-detail-item">1/2lb</div>
+                            <div class="gram-detail-item">1/4lb</div>
+                        </div>
+                        <button>Add to Cart</button>
+                    </div>
+                </div> -->
+            </div>
+        </section>
+    </main>
+
+    <section class="unlock">
+        <div class="content">
+            <div class="unlock-20">
+                <h3>Unlock 20% off your first order</h3>
+                <p>Reveal coupon code by entering your email</p>
+            </div>
+
+            <div class="space"></div>
+
+            <div class="email-reveal">
+                <input type="email" placeholder="Email Address">
+                <button class="reveal">Reveal coupon</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+
+
+        <div class="content">
+
+            <div class="contact">
+
+                <div class="top-shelf">
+                    <div class="top-shelf-img">
+                        <img src="images/logo.png" alt="">
+                    </div>
+                    <div class="top-shelf-content">
+                        <p>#1 Canadian top rated online dispensary that meets the customers needs in every single
+                            medical marijuana aspect. The team here at TopShelfBC is heavily involved in the
+                            Canadian cannabis industry for over 15 years. We strive to provide the top quality
+                            products, service and care at the lowest prices you’ll ever find.</p>
+                    </div>
+                </div>
+
+                <div class="contact-info">
+                    <div class="quick-link">
+                        <h3>QUICK LINK</h3>
+
+                        <div class="content">
+                            <div class="left">
+                                <p>Track Your Order</p>
+                                <p>Shop All</p>
+                                <p>Flower</p>
+                                <p>Edibles</p>
+                                <p>Conventrates</p>
+                                <p>Refunds</p>
+                            </div>
+
+                            <div class="right">
+                                <p>Mushrooms</p>
+                                <p>Promotions / Bundles</p>
+                                <p>Support</p>
+                                <p>Reward</p>
+                                <p>Blog</p>
+                                <p>Shipping Faq</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-us">
+                        <h3>Contact us</h3>
+                        <p>info@topshelfbc.cc</p>
+                    </div>
+
+                    <div class="more">
+                        <h3>More</h3>
+                        <div class="content">
+                            <div class="left">
+                                <p>Buy weed online in Canada</p>
+                                <p>Buy weed online in New Brunswick</p>
+                                <p>Buy weed online in Prince Edward Island</p>
+                                <p>Buy weed online in Northwest Territories</p>
+                                <p>Buy weed online in Saskatchewan</p>
+                            </div>
+
+                            <div class="right">
+                                <p>Buy weed online in Manitoba</p>
+                                <p>Buy weed online in Quitebec</p>
+                                <p>Buy weeb online in British Columbia</p>
+                                <p>Buy weeb online in Ontario</p>
+                                <p>Buy weed online in Alberta</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="payment">
+                        <div><img src="images/mastercard.png" alt=""></div>
+                        <div><img src="images/mastercard2.png" alt=""></div>
+                        <div><img src="images/mastercard3.png" alt=""></div>
+                        <div><img src="images/mastercard4.png" alt=""></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <div class="left">
+                    <p>&copy; 2022 Top Shelf BC. All Rights Reserved.</p>
+                </div>
+                <div class="right">
+                    <ul>
+                        <li>Out Of Stock</li>
+                        <li>Privacy Policy</li>
+                        <li>Terms & Conditions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+
+    <!-- <script src="featuredProduct.js"></script> -->
+    <!-- <script src="renderReview.js"></script>
+    <script src="productPage.js"></script>
+    <script src="product.js"></script>
+    <script src="productDisplay.js"></script> -->
+    <script type="module" src="./js/main.js"></script>
+</body>
+
+</html>

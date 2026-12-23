@@ -1,0 +1,114 @@
+{
+  "productDetails": [
+    {
+      "id": "prod_01",
+      "code": "product1",
+      "slug": "mix-and-match-shatter-budder-28g",
+      "sku": "N/A",
+      "category": "CONCENTRATES",
+      "categories": [
+        "AAAA Weed",
+        "Indica"
+      ],
+      "name": "Mix And Match Shatter/Budder 28g (4 X 7G)",
+      "description": "Jungle Diamonds is a slightly indica dominant hybrid strain (60% indica/40% sativa)...",
+      "badges": [
+        {
+          "text": "$60 ounce",
+          "style": "warning"
+        }
+      ],
+      "strainTag": "Indica 70%",
+      "pointsReward": 80,
+      "ratingAvg": 4.6,
+      "reviewCount": 135,
+      "images": [
+        "/img/spiderman0.png",
+        "/img/spiderman1.pmg",
+        "/img/spiderman2.png",
+        "/img/spiderman3.png"
+      ],
+      "attributes": {
+        "effects": [
+          "Calming",
+          "Creative",
+          "Happy",
+          "Relaxing",
+          "Sleepy",
+          "Uplifting"
+        ],
+        "mayRelieve": [
+          "Anxiety",
+          "Arthritis",
+          "Chronic Pain",
+          "Depression"
+        ],
+        "aromas": [
+          "Chemical",
+          "Citrus",
+          "Earthy",
+          "Pungent",
+          "Sour"
+        ]
+      },
+      "variants": [
+        {
+          "id": "v_28g",
+          "label": "28g",
+          "price": 120,
+          "compareAtPrice": 200,
+          "unitDisplay": null,
+          "stock": 10
+        },
+        {
+          "id": "v_half",
+          "label": "1/2lb",
+          "price": 320,
+          "compareAtPrice": 400,
+          "unitDisplay": null,
+          "stock": 0
+        },
+        {
+          "id": "v_quarter",
+          "label": "1/4lb",
+          "price": 180,
+          "compareAtPrice": 240,
+          "unitDisplay": null,
+          "stock": 5
+        }
+      ],
+      "addons": [
+        {
+          "id": "a_4g",
+          "name": "Add Integra Pack - 4g",
+          "price": 2
+        },
+        {
+          "id": "a_8g",
+          "name": "Add Integra Pack - 8g",
+          "price": 3
+        }
+      ]
+    },
+    {
+        "id": "prod_02",
+        "slug": "mix-and-match-28g",
+        "sku": "N/A",
+        "category": "FLOWER",
+        "categories": ["AAAA Weed", "Indica"]
+    }
+  ],
+
+
+  "reviews": [
+    {
+      "id": "rev_01",
+      "productId": "prod_01",
+      "authorName": "Vikki Starr",
+      "avatarUrl": "/img/avatar1.jpg",
+      "rating": 4,
+      "comment": "Absolutely love TopShelfBC; affordable on any budget...",
+      "createdAt": "2023-01-15"
+    }
+  ]
+}

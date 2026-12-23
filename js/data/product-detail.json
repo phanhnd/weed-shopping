@@ -1,0 +1,49 @@
+{
+    "id": 1,
+    "category": "Concentrates",
+    "name": "Mix And Match Shatter/Budder 28g (4 X 7G)",
+    "productTags": [
+        "Indica",
+         "Sativa 100%"
+    ],
+    "oldPrice": 200,
+    "price": 120,
+    "rating": 4.6,
+    "reviewCount": 135,
+    "effects": [
+        {
+            "icon": "images/colorfilter.png",
+            "title": "EFFECT",
+            "text": "Calming, Creative, Happy, Relaxing, Uplifting"
+        },
+        {
+            "icon": "images/mdi_brain-freeze-outline.png",
+            "title": "MAY RELIEVE",
+            "text": "Anxiety, Arthritis, Chronic Pain, Depression, Fatigue, Inflammation, Insomnia, Irregular Bowel Movements, Migraines, Mood Swings"
+        },
+        {
+            "icon": "images/carbon_smoke.png",
+            "title": "AROMAS",
+            "text": "Chemical, Citrus, Earthy, Pungent, Sour"
+        }
+    ],
+    "shortDescription": "Jungle Diamonds is a slightly indica dominant hybrid strain (60% indica/40% sativa) created through crossing the infamous Slurricane X Gorilla Glue #4 strains.",
+    "points": 80,
+    "stock": "In Stock",
+    "weights": [
+        { "label": "28g", "price": 120, "default": true },
+        { "label": "1/2lb", "price": 200 },
+        { "label": "1/4lb", "price": 150 }
+    ],
+    "integras": [
+        { "label": "4g", "price": 2 },
+        { "label": "8g", "price": 3 }
+    ],
+    "sku": "N/A",
+    "categories": "AAAA Weed, Indica",
+    "shippingNotes": [
+        "Free Xpress Shipping on orders over <span>$149</span>",
+        "Order before 12:00pm for sameday dispatch",
+        "Support & ordering open 7 day a week"
+    ]
+}

@@ -1,4 +1,4 @@
-const testtimonials = [
+/* const testtimonials = [
     {
         id: 1, 
         image: "images/ava6.png",
@@ -82,4 +82,4 @@ function renderTestimonials(data){
     });
 }
 
-renderTestimonials(testtimonials);
+renderTestimonials(testtimonials); */

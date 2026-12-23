@@ -93,7 +93,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         const emailValue = emailInput.value.trim();
-        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/ ;
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
         if(!emailValue || !emailRegex.test(emailValue)) {
             alert("Please enter a valid email!");

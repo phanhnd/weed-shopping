@@ -1,0 +1,65 @@
+{
+    "products": [
+        {
+            "id": "product-001",
+            "name": "Mix And Match Shatter/Budder 28g",
+            "category": ["Concentrates"],
+            "tags": ["Indica", "Sativa 100%"],
+            "sku": "N/A",
+            "price": {
+                "original": 200,
+                "current": 120
+            },
+            "rating": {
+                "average": 4.6,
+                "totalReviews": 135
+            },
+            "attributes": {
+                "effects": ["Calming", "Creative", "Happy"],
+                "mayRelieve": ["Anxiety", "Chronic Pain"],
+                "aromas": ["Chemical", "Citrus", "Earthy"]
+            },
+            "description": {
+                "short": "Jungle Diamonds is a slightly indica dominant hybrid...",
+                "full": "Full product description..."
+            },
+            "variants": [
+                {
+                    "id": "weight-1",
+                    "name": "28g",
+                    "price": 120,
+                    "stock": 20
+                },
+                {
+                    "id": "weight-2",
+                    "name": "1/2lb",
+                    "price": 300,
+                    "stock": 10
+                },
+                {
+                    "id": "weight-3",
+                    "name": "1/4lb",
+                    "price": 500,
+                    "stock": 5
+                }
+            ],
+            "addOns": [
+                {
+                    "id": "addon-1",
+                    "name": "Integra Pack - 4g",
+                    "price": 2
+                },
+                {
+                    "id": "addon-2",
+                    "name": "Integra Pack - 8g",
+                    "price": 3
+                }
+            ],
+            "points": 80,
+            "shipping": [
+                "Free Express Shipping on orders over $149",
+                "Same-day dispatch"
+            ]
+        }
+    ]
+}

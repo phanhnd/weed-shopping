@@ -1,0 +1,26 @@
+/* Entry point - chỉ chứa import */
+
+/* 1. Base */
+@import url('./base/reset.css');
+@import url('./base/variables.css');
+@import url('./base/typography.css');
+
+/* 2. Layout */
+@import url('./layout/header.css');
+@import url('./layout/footer.css');
+@import url('./layout/grid.css');
+
+/* 3. Componenents */
+@import url('./components/button.css');
+
+/* 4. Features */
+@import url('./features/hero.css');
+
+/* 5. Pages */
+@import url('./pages/home.css');
+
+/* 
+* Thứ tự import quan trọng: variables.css phải import trước các file khác, reset.css nên đứng đầu tiên
+* Hiệu năng: @import trong CSS có thể gây chậm nếu quá nhiều file
+* Không @import lồng nhau
+ */
