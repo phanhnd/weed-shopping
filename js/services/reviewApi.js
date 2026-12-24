@@ -5,7 +5,7 @@
 4. Cache cũng không có thì dùng dữ liệu cứng 
  */
 
-import { savaReviewsToCache, getReviewsFromCache } from "./storage";
+import { savaReviewsToCache, getReviewsFromCache } from "./storage.js";
 
 const API_URL = 'http://localhost:3000/reviews';
 

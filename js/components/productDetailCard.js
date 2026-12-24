@@ -89,7 +89,7 @@ function renderProductWeight(product) {
             <h3>Weight</h3>
 
             <div class="gram">
-                ${product.sizes.map((size, index) => `
+                ${product.weights.map((size, index) => `
                     <div class="item ${index === 0 ? "chosen" : ""}">
                         ${size.name}
                     </div>
@@ -106,7 +106,7 @@ function renderIntegraPack(product) {
             <h3>Add Integra Pack</h3>
 
             <div class="gram-dola">
-                ${product.integraPacks.map(pack => `
+                ${product.integras.map(pack => `
                     <div class="item">
                         <div class="tick">
                             <img src="images/Tick.png" alt="">
@@ -148,7 +148,7 @@ function renderProductBillItems(product) {
                 <div class="money">$${product.price.toFixed(2)}</div>
             </div>
 
-            ${product.integraPacks.map(pack => `
+            ${product.integras.map(pack => `
                 <div class="item">
                     <div class="name">Add Integra Pack - ${pack.name}</div>
                     <div class="money">$${pack.price.toFixed(2)}</div>
@@ -224,7 +224,7 @@ function renderProductMeta(product) {
             <div class="categories">
                 <div>Categories</div>
                 <div>:</div>
-                <div>${product.categories.join(", ")}</div>
+                <div>${product.categories}</div>
             </div>
         </div>
     `;
@@ -239,9 +239,9 @@ export function renderProductDetailCard(product) {
             ${renderProductAffect(product)}
             ${renderProductDescription(product)}
             ${renderProductOptions(product)}
-            ${renderPurchaseNote(product)}
+            ${renderProductPurchase(product)}
             ${renderProductBill(product)}
             ${renderProductMeta(product)}
     </div>
-  `
+  `;
 }

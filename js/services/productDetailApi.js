@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3000/productDetails"
+const API_URL = "http://localhost:3000/productDetail"
 
 export async function fetchProductDetail() {
   try {

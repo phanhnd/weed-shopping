@@ -8,6 +8,9 @@ export async function initCommonFeatures() {
 
         const { initLimitedOfferCountdown } = await import('./features/header/limitedOfferCountdown.js');
         initLimitedOfferCountdown();
+
+        const { initEmailReveal } = await import('./features/promotion/emailReveal.js');
+        initEmailReveal();
     } catch (err) {
         console.error('Loi khoi tao common features:', err);
     }
@@ -22,6 +25,7 @@ export async function initPageFeatures(page) {
         home: () => import('./pages/home.js'),
         product: () => import('./pages/productPage.js'),
         transaction: () => import('./pages/transaction.js'),
+        category: () => import('./pages/category.js')
     }
 
     const loader = pageMap[page];
