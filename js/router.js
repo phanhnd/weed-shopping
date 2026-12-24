@@ -11,6 +11,9 @@ export async function initCommonFeatures() {
 
         const { initEmailReveal } = await import('./features/promotion/emailReveal.js');
         initEmailReveal();
+
+        const { initCart } = await import('./features/cart/cartDrawer.js');
+        initCart();
     } catch (err) {
         console.error('Loi khoi tao common features:', err);
     }

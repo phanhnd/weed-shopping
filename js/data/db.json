@@ -1,4 +1,87 @@
 {
+    "productDetail": [
+        {
+            "id": 1,
+            "category": "Concentrates",
+            "name": "Mix And Match Shatter/Budder 28g (4 X 7G)",
+            
+            "productTags": [
+                {
+                    "idTag": "idt01",
+                    "name": "Indica"
+                },
+                {
+                    "idTag": "idt02",
+                    "name": "Saviva 100%"
+                }
+            ],
+            "oldPrice": 200,
+            "price": 120,
+            "rating": 4.6,
+            "reviewCount": 135,
+            "effects": [
+                {
+                    "icon": "images/colorfilter.png",
+                    "title": "EFFECT",
+                    "text": "Calming, Creative, Happy, Relaxing, Uplifting"
+                },
+                {
+                    "icon": "images/mdi_brain-freeze-outline.png",
+                    "title": "MAY RELIEVE",
+                    "text": "Anxiety, Arthritis, Chronic Pain, Depression, Fatigue, Inflammation, Insomnia, Irregular Bowel Movements, Migraines, Mood Swings"
+                },
+                {
+                    "icon": "images/carbon_smoke.png",
+                    "title": "AROMAS",
+                    "text": "Chemical, Citrus, Earthy, Pungent, Sour"
+                }
+            ],
+            "shortDescription": "Jungle Diamonds is a slightly indica dominant hybrid strain (60% indica/40% sativa) created through crossing the infamous Slurricane X Gorilla Glue #4 strains.",
+            "points": 80,
+            "stock": "In Stock",
+            "weights": [
+                {
+                    "label": "28g",
+                    "price": 120,
+                    "default": true
+                },
+                {
+                    "label": "1/2lb",
+                    "price": 200
+                },
+                {
+                    "label": "1/4lb",
+                    "price": 150
+                }
+            ],
+            "integras": [
+                {
+                    "label": "4g",
+                    "price": 2
+                },
+                {
+                    "label": "8g",
+                    "price": 3
+                }
+            ],
+            "sku": "N/A",
+            "categories": "AAAA Weed, Indica",
+            "shippingNotes": [
+                {
+                    "idShipNote": "ids01",
+                    "label": "Free Xpress Shipping on orders over <span>$149</span>"
+                },
+                {
+                    "idShipNote": "ids02",
+                    "label": "Order before 12:00pm for sameday dispatch"
+                },
+                {
+                    "idShipNote": "ids03",
+                    "label": "Support & ordering open 7 day a week"
+                }
+            ]
+        }
+    ],
     "articles": [
         {
             "id": 1,
@@ -47,6 +130,62 @@
             "title": "Cannabis: Frequently Asked Questions",
             "description": "Find answers to common questions about cannabis and its regulation.",
             "url": "article/article-6.html"
+        }
+    ],
+    "testimonials": [
+        {
+            "id": 1,
+            "image": "images/ava6.png",
+            "name": "Thanos",
+            "star": "images/Star3.png",
+            "comment": "The hardest choices require the strongest wills.",
+            "date": "January 20, 2025"
+        },
+        {
+            "id": 2,
+            "image": "images/ava3.png",
+            "name": "Iron Man",
+            "star": "images/Star3.png",
+            "comment": "Is it better to feared or respected? I say, is it too much to ask for both? Sometimes you gotta run before you can walk",
+            "date": "January 25, 2025"
+        },
+        {
+            "id": 3,
+            "image": "images/ava4.png",
+            "name": "Captain American",
+            "star": "images/Star3.png",
+            "comment": "I Can do this all day. The price of freedom is high. It always has been.",
+            "date": "January 15, 2025"
+        },
+        {
+            "id": 4,
+            "image": "images/ava5.png",
+            "name": "Spider-Man",
+            "star": "images/Star3.png",
+            "comment": "With great power comes great responsibility. If you're nothing without the suit, then you shouldn't have it.",
+            "date": "January 15, 2025"
+        },
+        {
+            "id": 5,
+            "image": "images/ava7.png",
+            "name": "Doctor Strange",
+            "star": "images/Star3.png",
+            "comment": "We never lose our demons, Mordo. We only learn to live above them.",
+            "date": "January 15, 2025"
+        },
+        {
+            "id": 6,
+            "image": "images/ava8.png",
+            "name": "Natasha Romanoff",
+            "star": "images/Star3.png",
+            "comment": "I've got red in my ledger. I'd like to wipe it out.",
+            "date": "January 15, 2025"
+        }
+    ],
+    "products": [
+        {
+            "id": "prd1",
+
         }
     ]
 }

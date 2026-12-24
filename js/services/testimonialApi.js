@@ -3,10 +3,12 @@
 * @returns {Promise<Array>} - Mảng các đánh giá
  */
 
+const API_URL = "http://localhost:3000/testimonials"
+
 
 export async function fetchTestimonials() {
     try {
-        const response = await fetch('../data/testimonials.js');
+        const response = await fetch(API_URL);
         if(!response.ok) throw new Error('Fetch failed');
         return await response.json();
     } catch (error) {

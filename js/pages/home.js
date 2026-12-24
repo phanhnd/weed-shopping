@@ -11,7 +11,7 @@ export async function initHomePage() {
         initMobileMenu(),
         initTestimonialList(),
         initArticleList(),
-        initEmailReveal(),
+        initEmailReveal()
     ]);
 
     //2. Render các khu vực sản phẩm (dùng chung 1 component)
