@@ -1,0 +1,65 @@
+{
+  "filters": [
+    "Flowers",
+    "Mushrooms",
+    "Concentrate",
+    "Edibles",
+    "Shop All Weed"
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Mix And Match Shatter/Budder 28g (4 X 7G)",
+      "category": "Concentrates",
+      "rating": 4.6,
+      "reviewCount": 135,
+      "strainType": "Indica 70%",
+      "price": 102.0,
+      "originalPrice": 200.0,
+      "priceUnit": null,
+      "badge": null,
+      "sizes": [
+        "28g",
+        "1/2lb",
+        "1/4lb"
+      ],
+      "availability": "out_of_stock"
+    },
+    {
+      "id": 2,
+      "name": "2 Oz Deal Watermelon Zkittles + Purple Gushers",
+      "category": "Flower",
+      "rating": 4.6,
+      "reviewCount": 135,
+      "strainType": "Sativa 100%",
+      "price": 80.0,
+      "originalPrice": null,
+      "priceUnit": "gram",
+      "badge": null,
+      "sizes": [
+        "28g",
+        "1/2lb",
+        "1/4lb"
+      ],
+      "availability": "in_stock"
+    },
+    {
+      "id": 3,
+      "name": "2 Oz Deal Ahi Tuna + Master Tuna",
+      "category": "Flower",
+      "rating": 4.6,
+      "reviewCount": 135,
+      "strainType": null,
+      "price": 120.0,
+      "originalPrice": 200.0,
+      "priceUnit": null,
+      "badge": "$60 ounce",
+      "sizes": [
+        "28g",
+        "1/2lb",
+        "1/4lb"
+      ],
+      "availability": "in_stock"
+    }
+  ]
+}

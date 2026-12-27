@@ -6,11 +6,18 @@
  */
 
 export function renderProductCard(product) {
+    const isOut = product.status === 'Out Of Stock';
+
+    const overlay = isOut
+        ? `<div class='out-of-stock-overlay'>Out Of Stock</div>`
+        : '';
+
     return `
         <div class="item-detail">
                     <div class="item-img">
                         <img src="${product.image}" alt="">
                     </div>
+                    ${overlay}
                     <div class="item-info">
                         <p class="flower">${product.category}</p>
                         <p class="name">${product.name}</p>
@@ -33,9 +40,9 @@ export function renderProductCard(product) {
                             <span class="dollar">$80.00</span> / gram
                         </div>
                         <div class="gram-details">
-                            <div class="gram-detail-item">${product.sizes[0].name}</div>
-                            <div class="gram-detail-item">${product.sizes[1].name}</div>
-                            <div class="gram-detail-item">${product.sizes[2].name}</div>
+                            <div class="gram-detail-item">${product.grams[0]}</div>
+                            <div class="gram-detail-item">${product.grams[1]}</div>
+                            <div class="gram-detail-item">${product.grams[2]}</div>
                         </div>
                         <button>Add to Cart</button>
                     </div>

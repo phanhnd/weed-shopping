@@ -3,7 +3,8 @@ import { initTestimonialList } from "../features/testimonials/testimonialList.js
 import { initArticleList } from "../features/articles/articleList.js";
 import { initEmailReveal } from "../features/promotion/emailReveal.js";
 import { renderProductSection } from "../features/products/productSection.js";
-import { fetchOnSale, fetTopSelling, fetchNewArrivals, fetchFeatured } from "../services/productApi.js";
+import { fetchOnSale, fetchTopSelling, fetchFeatured, fetchRecently } from "../services/productApi.js";
+import { initProductList } from "../features/products/productList.js";
 
 export async function initHomePage() {
     //1. Các feature độc lập -> chạy song song cho nhanh
@@ -11,7 +12,8 @@ export async function initHomePage() {
         initMobileMenu(),
         initTestimonialList(),
         initArticleList(),
-        initEmailReveal()
+        initEmailReveal(),
+        initProductList()
     ]);
 
     //2. Render các khu vực sản phẩm (dùng chung 1 component)
@@ -19,7 +21,7 @@ export async function initHomePage() {
         renderProductSection({
             containerId: 'top-selling-section',
             title: 'Best Sellers',
-            fetchFn: fetTopSelling,
+            fetchFn: fetchTopSelling,
             limit: 4, 
         }),
         renderProductSection({
@@ -33,6 +35,18 @@ export async function initHomePage() {
             title: 'Featured Products',
             fetchFn: fetchFeatured,
             limit: 4, 
+        }),
+        renderProductSection({
+            containerId: 'best-seller',
+            title: 'Best Sellers',
+            fetchFn: fetchTopSelling,
+            limit: 4,
+        }),
+        renderProductSection({
+            containerId: 'recently-products',
+            title: 'Recently Added',
+            fetchFn: fetchRecently,
+            limit: 4,
         }),
     ]);
 }

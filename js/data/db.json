@@ -4,7 +4,6 @@
             "id": 1,
             "category": "Concentrates",
             "name": "Mix And Match Shatter/Budder 28g (4 X 7G)",
-            
             "productTags": [
                 {
                     "idTag": "idt01",
@@ -184,8 +183,319 @@
     ],
     "products": [
         {
-            "id": "prd1",
-
+            "id": "prd02",
+            "image": "images/flower2.png",
+            "category": "CONCENTRATES",
+            "name": "Premium Live Resin 14g (2 X 7G)",
+            "rating": 4.8,
+            "reviews": 210,
+            "material": "Sativa 60%",
+            "originalPrice": 18000,
+            "newPrice": 9500,
+            "grams": [
+                "14g",
+                "1/2lb",
+                "1/4lb"
+            ],
+            "status": "In Stock",
+            "badge": "$55 ounce",
+            "sold": 320,
+            "createdAt": "2026-12-25T11:15:00+07:00",
+            "featured": "true"
+        },
+        {
+            "id": "prd03",
+            "image": "images/flower3.png",
+            "category": "FLOWERS",
+            "name": "Blue Dream AAA 28g",
+            "rating": 4.5,
+            "reviews": 98,
+            "material": "Sativa 70%",
+            "originalPrice": 15000,
+            "newPrice": 8500,
+            "grams": [
+                "28g",
+                "1/2lb",
+                "1/4lb"
+            ],
+            "status": "In Stock",
+            "badge": "$45 ounce",
+            "sold": 150,
+            "createdAt": "2026-12-25T11:30:00+07:00",
+            "featured": "false"
+        },
+        {
+            "id": "prd04",
+            "image": "images/flower4.png",
+            "category": "EDIBLES",
+            "name": "THC Gummies Assorted 500mg",
+            "rating": 4.7,
+            "reviews": 175,
+            "material": "Hybrid 50%",
+            "originalPrice": 12000,
+            "newPrice": 7000,
+            "grams": [
+                "10pcs",
+                "20pcs",
+                "50pcs"
+            ],
+            "status": "In Stock",
+            "badge": "Best Seller",
+            "sold": 410,
+            "createdAt": "2026-12-25T12:00:00+07:00",
+            "featured": "true"
+        },
+        {
+            "id": "prd05",
+            "image": "images/flower5.png",
+            "category": "CONCENTRATES",
+            "name": "Diamond Sauce 7g",
+            "rating": 4.9,
+            "reviews": 88,
+            "material": "Indica 80%",
+            "originalPrice": 16000,
+            "newPrice": 11000,
+            "grams": [
+                "7g",
+                "14g",
+                "28g"
+            ],
+            "status": "Out Of Stock",
+            "badge": "$70 ounce",
+            "sold": 95,
+            "createdAt": "2026-12-25T12:20:00+07:00",
+            "featured": "false"
+        },
+        {
+            "id": "prd06",
+            "image": "images/flower5.png",
+            "category": "FLOWERS",
+            "name": "OG Kush Premium 14g",
+            "rating": 4.4,
+            "reviews": 142,
+            "material": "Indica 65%",
+            "originalPrice": 14000,
+            "newPrice": 7800,
+            "grams": [
+                "14g",
+                "28g",
+                "1/2lb"
+            ],
+            "status": "In Stock",
+            "badge": "$40 ounce",
+            "sold": 260,
+            "createdAt": "2026-12-25T12:45:00+07:00",
+            "featured": "true"
+        },
+        {
+            "id": "prd07",
+            "image": "images/flower7.png",
+            "category": "EDIBLES",
+            "name": "Chocolate Brownie Bites 250mg",
+            "rating": 4.3,
+            "reviews": 67,
+            "material": "Hybrid 50%",
+            "originalPrice": 9000,
+            "newPrice": 5500,
+            "grams": [
+                "4pcs",
+                "8pcs",
+                "16pcs"
+            ],
+            "status": "In Stock",
+            "badge": "New Arrival",
+            "sold": 180,
+            "createdAt": "2026-12-25T13:10:00+07:00",
+            "featured": "false"
+        },
+        {
+            "id": "prd08",
+            "image": "images/flower8.png",
+            "category": "CONCENTRATES",
+            "name": "Rosin Cold Cure 14g",
+            "rating": 4.8,
+            "reviews": 156,
+            "material": "Sativa 55%",
+            "originalPrice": 22000,
+            "newPrice": 13500,
+            "grams": [
+                "14g",
+                "1/2lb",
+                "1/4lb"
+            ],
+            "status": "In Stock",
+            "badge": "$80 ounce",
+            "sold": 140,
+            "createdAt": "2026-12-25T13:35:00+07:00",
+            "featured": "true"
+        },
+        {
+            "id": "prd09",
+            "image": "images/flower9.png",
+            "category": "FLOWERS",
+            "name": "Sour Diesel AAA 28g",
+            "rating": 4.6,
+            "reviews": 120,
+            "material": "Sativa 75%",
+            "originalPrice": 15500,
+            "newPrice": 8900,
+            "grams": [
+                "28g",
+                "1/2lb",
+                "1/4lb"
+            ],
+            "status": "Out Of Stock",
+            "badge": "$48 ounce",
+            "sold": 210,
+            "createdAt": "2026-12-25T14:00:00+07:00",
+            "featured": "false"
+        },
+        {
+            "id": "prd10",
+            "image": "images/flower2.png",
+            "category": "EDIBLES",
+            "name": "THC Beverage Lemonade 100mg",
+            "rating": 4.2,
+            "reviews": 54,
+            "material": "Hybrid 50%",
+            "originalPrice": 8000,
+            "newPrice": 4800,
+            "grams": [
+                "1 bottle",
+                "6 bottles",
+                "12 bottles"
+            ],
+            "status": "In Stock",
+            "badge": "Refreshing",
+            "sold": 300,
+            "createdAt": "2026-12-25T14:25:00+07:00",
+            "featured": "true"
+        },
+        {
+            "id": "prd11",
+            "image": "images/flower9.png",
+            "category": "CONCENTRATES",
+            "name": "Crumble Wax 28g",
+            "rating": 4.7,
+            "reviews": 110,
+            "material": "Indica 70%",
+            "originalPrice": 19000,
+            "newPrice": 10800,
+            "grams": [
+                "28g",
+                "1/2lb",
+                "1/4lb"
+            ],
+            "status": "In Stock",
+            "badge": "$62 ounce",
+            "sold": 175,
+            "createdAt": "2026-12-25T14:50:00+07:00",
+            "featured": "false"
+        },
+        {
+            "id": "prd12",
+            "image": "images/flower3.png",
+            "category": "FLOWERS",
+            "name": "Granddaddy Purple 14g",
+            "rating": 4.9,
+            "reviews": 230,
+            "material": "Indica 85%",
+            "originalPrice": 16500,
+            "newPrice": 9900,
+            "grams": [
+                "14g",
+                "28g",
+                "1/2lb"
+            ],
+            "status": "In Stock",
+            "badge": "Top Rated",
+            "sold": 380,
+            "createdAt": "2026-12-25T15:15:00+07:00",
+            "featured": "true"
+        },
+        {
+            "id": "prd13",
+            "image": "images/flower5.png",
+            "category": "EDIBLES",
+            "name": "Mint THC Lozenges 300mg",
+            "rating": 4.5,
+            "reviews": 91,
+            "material": "Hybrid 50%",
+            "originalPrice": 10000,
+            "newPrice": 6200,
+            "grams": [
+                "10pcs",
+                "30pcs",
+                "60pcs"
+            ],
+            "status": "Out Of Stock",
+            "badge": "Discreet",
+            "sold": 220,
+            "createdAt": "2026-12-25T15:40:00+07:00",
+            "featured": "false"
+        },
+        {
+            "id": "prd14",
+            "image": "images/flower9.png",
+            "category": "CONCENTRATES",
+            "name": "Hashish Pressed 14g",
+            "rating": 4.6,
+            "reviews": 77,
+            "material": "Indica 75%",
+            "originalPrice": 13000,
+            "newPrice": 8200,
+            "grams": [
+                "14g",
+                "28g",
+                "1/2lb"
+            ],
+            "status": "In Stock",
+            "badge": "$50 ounce",
+            "sold": 130,
+            "createdAt": "2026-12-25T16:05:00+07:00",
+            "featured": "true"
+        },
+        {
+            "id": "prd15",
+            "image": "images/flower7.png",
+            "category": "FLOWERS",
+            "name": "White Widow AAA 28g",
+            "rating": 4.4,
+            "reviews": 105,
+            "material": "Hybrid 50%",
+            "originalPrice": 14500,
+            "newPrice": 8300,
+            "grams": [
+                "28g",
+                "1/2lb",
+                "1/4lb"
+            ],
+            "status": "In Stock",
+            "badge": "$42 ounce",
+            "sold": 240,
+            "createdAt": "2026-12-25T16:30:00+07:00",
+            "featured": "false"
+        },
+        {
+            "id": "prd16",
+            "image": "images/flower8.png",
+            "category": "CONCENTRATES",
+            "name": "Budder Premium 28g (4 X 7G)",
+            "rating": 4.8,
+            "reviews": 163,
+            "material": "Sativa 65%",
+            "originalPrice": 21000,
+            "newPrice": 11500,
+            "grams": [
+                "28g",
+                "1/2lb",
+                "1/4lb"
+            ],
+            "status": "In Stock",
+            "badge": "$65 ounce",
+            "sold": 195,
+            "createdAt": "2026-12-25T16:55:00+07:00",
+            "featured": "true"
         }
     ]
 }

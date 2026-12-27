@@ -686,6 +686,7 @@ header {
 
 .item-detail {
     max-width: 304px;
+    position: relative;
 }
 
 .best-dispensary .item-detail {
@@ -721,6 +722,21 @@ header {
     justify-content: center;
     text-align: center;
     gap: 8px;
+}
+
+.item-detail .out-of-stock-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(170, 170, 170, 0.95);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 10px 26px;
+  border-radius: 999px;
+  white-space: nowrap;
+  z-index: 3;
 }
 
 .item-info .flower {

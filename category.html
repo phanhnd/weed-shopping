@@ -53,6 +53,116 @@
             </div>
         </div>
 
+        <div class="overlay hidden" id="cartOverlay"></div>
+
+        <div class="cart hidden">
+            <div class="no-product">
+                <div class="title">
+                    <h3>Your Cart</h3>
+                    <p>(<span class="amount">0</span>)</p>
+                </div>
+
+                <div class="frame">
+                    <div class="bag">
+                        <img src="images/bag-2 (1).png" alt="">
+                    </div>
+                    <button class="show-product">Show Product</button>
+                </div>
+            </div>
+
+            <div class="has-product">
+                <div class="title">
+                    <h3>Your Cart</h3>
+                    <p>(<span id="cart-count">1</span>)</p>
+                </div>
+
+                <div class="product-list" id="cart-groups">
+                    <div class="product-item">
+
+                        <div class="product-img-amount">
+
+
+                            <div class="product-img">
+                                <img src="images/prd2.png" alt="">
+                            </div>
+                            <div class="product-detail">
+                                <div class="item">
+                                    <div class="name-amount">
+                                        <h5>Mix And Match Shatter/Budder 28g (4 X 7G)</h5>
+                                        <div class="amount-money">
+                                            <div class="amount">2x</div>
+                                            <div class="money">$120.00</div>
+                                        </div>
+                                    </div>
+                                    <div class="dele-money">
+                                        <div class="dele-img">
+                                            <img src="images/close-circle.png" alt="">
+                                        </div>
+                                        <div class="money">$245.00</div>
+                                    </div>
+                                </div>
+
+                                <div class="item">
+                                    <div class="name-amount">
+                                        <h5>Add Integra Pack - 4g</h5>
+                                        <div class="amount-money">
+                                            <div class="amount">1x</div>
+                                            <div class="money">$2.00</div>
+                                        </div>
+                                    </div>
+                                    <div class="dele-money">
+                                        <div class="dele-img">
+                                            <img src="images/close-circle.png" alt="">
+                                        </div>
+                                        <div class="money">$2.00</div>
+                                    </div>
+                                </div>
+
+                                <div class="item">
+                                    <div class="name-amount">
+                                        <h5>Add Integra Pack - 8g</h5>
+                                        <div class="amount-money">
+                                            <div class="amount">1x</div>
+                                            <div class="money">$3.00</div>
+                                        </div>
+                                    </div>
+                                    <div class="dele-money">
+                                        <div class="dele-img">
+                                            <img src="images/close-circle.png" alt="">
+                                        </div>
+                                        <div class="money">$3.00</div>
+                                    </div>
+                                </div>
+
+                                <div class="subtotal">
+                                    <h6>Subtotal</h6>
+                                    <div class="money">$245.00</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="total">
+                            <h5>TOTAL</h5>
+                            <div class="money" id="cart-total">$305.00</div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <button class="checkout">Checkout</button>
+
+                <div class="payment">
+                    <h4>Secure payments provided by</h4>
+                    <div class="payments">
+                        <img src="images/mastercard.png" alt="">
+                        <img src="images/mastercard2.png" alt="">
+                        <img src="images/mastercard3.png" alt="">
+                        <img src="images/mastercard4.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
 
     </header>
 
@@ -1043,10 +1153,7 @@
         </div>
     </footer>
 
-    <script src="scriptCategory.js"></script>
-    <script src="script.js"></script>
-    <script src="priceFilter.js"></script>
-    <script src="product.js"></script>
+    <script type="module" src="./js/main.js"></script>
 </body>
 
 </html>

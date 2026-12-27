@@ -16,30 +16,9 @@ export async function renderProductSection(config) {
     const container = document.getElementById(containerId);
     if(!container) return; 
 
-    //1. Hiển thị tiều đề + loading (tránh màn hình trắng khi chờ fetch)
-    container.innerHTML = `
-        <div class="section-header">
-            <h2>${title}</h2>
-            <a href="${viewAllLink}" class="view-all">View All</a>
-        </div>
-        <div class="section-body loading">Đang tải...</div>
-    `;
+    const products = await fetchFn();
 
-    //2. Lấy dữ liệu
-    const products = await fetchFn(limit);
-
-    //3. Render luoi  san pham 
-    const body = container.querySelector('.section-body');
-    body.classList.remove('loading');
-
-    if(products.length === 0) {
-        body.innerHTML = '<p class="empty">Chưa có sản phẩm nào.</p>';
-        return; 
-    }
-
-    body.innerHTML = `
-        <div class="product-grid">
-            ${products.map(renderProductCard).join('')} 
-        </div>
-    `;
+    container.innerHTML = products
+        .map(product => renderProductCard(product))
+        .join('');
 }
